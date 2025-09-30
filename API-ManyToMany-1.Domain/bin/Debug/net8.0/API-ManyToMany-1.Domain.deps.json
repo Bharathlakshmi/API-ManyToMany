@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "API-ManyToMany-1.Domain/1.0.0": {
+        "runtime": {
+          "API-ManyToMany-1.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "API-ManyToMany-1.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

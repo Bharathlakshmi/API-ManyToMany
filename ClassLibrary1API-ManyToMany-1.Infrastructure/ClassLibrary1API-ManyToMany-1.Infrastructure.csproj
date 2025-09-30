@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ClassLibrary1API_ManyToMany_1.Infrastructure</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\API-ManyToMany-1.Application\API-ManyToMany-1.Application.csproj" />
+    <ProjectReference Include="..\API-ManyToMany-1.Data\API-ManyToMany-1.Data.csproj" />
+    <ProjectReference Include="..\API-ManyToMany-1.Domain\API-ManyToMany-1.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.csproj.AssemblyReference.cache
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.AssemblyInfoInputs.cache
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.AssemblyInfo.cs
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.csproj.CoreCompileInputs.cache
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Data.deps.json
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Data.runtimeconfig.json
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Data.dll
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Data.pdb
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Domain.dll
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\bin\Debug\net8.0\API-ManyToMany-1.Domain.pdb
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-Many.D13719D3.Up2Date
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.dll
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\refint\API-ManyToMany-1.Data.dll
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.pdb
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\API-ManyToMany-1.Data.genruntimeconfig.cache
+D:\KANINI\API\API-ManyToMany-1\API-ManyToMany-1.Data\obj\Debug\net8.0\ref\API-ManyToMany-1.Data.dll
